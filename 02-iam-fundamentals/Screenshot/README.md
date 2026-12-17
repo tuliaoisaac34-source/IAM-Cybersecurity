@@ -1,51 +1,75 @@
 
-# 01 — IDENTITY, AUTHENTICATION & AUTHORIZATION
+# WEEK 2 — IAM FUNDAMENTALS
 
-## Identity
-A digital identity represents a person, service, or system that needs access to company resources.
+**Objective:** Understand how organizations manage identities, verify users, control permissions, and secure employee access.
 
-**Example: Employee Identity**
+## 1. IDENTITY, AUTHENTICATION & AUTHORIZATION
 
-| Attribute | Information |
+- **Identity:** Digital representation of a person, service, or system.
+- **Authentication:** Verifies who you are.
+- **Authorization:** Determines what you can access or do.
+
+**Example:** An employee successfully logs in but cannot access the HR database because they lack permission.
+
+## 2. RBAC, MFA & SSO
+
+- **RBAC:** Assigns permissions based on job roles.
+- **MFA:** Requires multiple authentication factors, such as a password and security key.
+- **SSO:** Allows users to access multiple connected applications through one authentication process.
+
+**Example:** Finance staff access financial reports, while HR staff access employee records.
+
+## 3. IAM POLICIES & PRIVILEGED ACCESS
+
+- **IAM Policies:** Define which actions users can perform on specific resources.
+- **Privileged Access:** Permissions for sensitive administrative operations.
+- **PAM:** Practices and tools used to secure and monitor privileged accounts.
+
+**Security practices:**
+- Require MFA for administrators.
+- Use separate standard and administrator accounts.
+- Apply least privilege.
+- Monitor administrative activities.
+
+## 4. JOINER, MOVER & LEAVER (JML)
+
+| Lifecycle | IAM Responsibilities |
 |---|---|
-| Username | john.smith |
-| Department | Finance |
-| Job Title | Finance Analyst |
-| Email | john@company.com |
-| Status | Active |
+| Joiner | Create account and assign approved access. |
+| Mover | Update permissions and remove outdated access. |
+| Leaver | Disable account and revoke access according to policy. |
 
-## Authentication — WHO ARE YOU?
-The process of verifying a user's identity before allowing access.
+**Goal:** Ensure employees have appropriate access throughout their employment.
 
-Examples:
-- Password
-- PIN
-- Authenticator application
-- Fingerprint
-- Security key
+## 5. ACCESS REVIEWS
 
-## Authorization — WHAT CAN YOU ACCESS?
-The process of determining what resources and actions an authenticated user is permitted to use.
+An access review checks whether employees still need their assigned permissions.
 
-Examples:
-- View financial reports
-- Edit company documents
-- Access HR records
-- Reset user passwords
+**Example findings:**
+- Finance employee has unnecessary HR access.
+- Transferred employee retains old department permissions.
+- Former employee still has an active account.
+- Standard employee has unnecessary administrator privileges.
 
-## Practical Scenario
+**Recommended actions:** Review, obtain approval, remove unnecessary access, document changes, and verify completion.
 
-John successfully logs into the company system but cannot access the HR database.
+---
 
-- Authentication: SUCCESS — his identity was verified.
-- Authorization: DENIED — he does not have permission to access HR records.
+## KEY TAKEAWAYS
 
-## KEY DIFFERENCE
-
-| Authentication | Authorization |
+| Concept | Main Purpose |
 |---|---|
-| Verifies identity | Determines permissions |
-| Who are you? | What can you do? |
-| Happens before access decisions | Determines resource access |
+| Identity | Represents a user |
+| Authentication | Verifies identity |
+| Authorization | Controls permissions |
+| RBAC | Assigns access by role |
+| MFA | Strengthens sign-in security |
+| SSO | Simplifies application access |
+| IAM Policy | Defines access rules |
+| PAM | Protects privileged accounts |
+| JML | Manages employee access lifecycle |
+| Access Review | Identifies unnecessary access |
 
-**KEY TAKEAWAY:** A successful login does not automatically mean a user has permission to access every resource.
+**FINAL OBJECTIVE:** Ensure the right people have the right access to the right resources at the right time.
+
+**Portfolio Scope:** Conceptual IAM exercise using fictional employees. No live identity provider or production accounts configured.
