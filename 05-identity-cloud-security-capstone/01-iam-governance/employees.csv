@@ -1,0 +1,6 @@
+EmployeeID,Name,Department,JobTitle,Status,Groups
+E001,Maya Chen,Finance,Finance Analyst,Active,Finance-Users
+E002,Daniel Reyes,HR,HR Specialist,Active,HR-Users
+E003,Olivia Park,IT,IT Support,Active,IT-Users
+E004,Ethan Cole,Sales,Sales Representative,Terminated,Sales-Users
+E005,Ava Morgan,Finance,Finance Analyst,Active,Finance-Users;Admin-Users
