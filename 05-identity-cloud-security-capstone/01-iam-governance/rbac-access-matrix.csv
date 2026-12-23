@@ -1,0 +1,5 @@
+JobTitle,Department,AllowedGroups
+Finance Analyst,Finance,Finance-Users
+HR Specialist,HR,HR-Users
+IT Support,IT,IT-Users
+Sales Representative,Sales,Sales-Users
